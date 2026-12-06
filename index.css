@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { --bg:#f6f5fb; --card:#ffffff; --line:#e5e3f0; --txt:#17151f; --mut:#6b6880; }
+.dark { --bg:#0a0a0e; --card:#13131a; --line:#24242f; --txt:#f1f0f7; --mut:#8f8da3; }
+body { background: var(--bg); color: var(--txt); font-family: 'Segoe UI', system-ui, sans-serif; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #8b5cf6; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
